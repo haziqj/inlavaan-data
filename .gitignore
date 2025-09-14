@@ -5,3 +5,9 @@
 .httr-oauth
 .DS_Store
 .quarto
+
+# Ignore everything in data/
+data-raw/*
+
+# But keep all .R files
+!data-raw/*.R
